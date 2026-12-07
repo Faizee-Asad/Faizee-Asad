@@ -19,7 +19,6 @@
 ## 👁️‍🗨️ About me
 
 - 🔭 &nbsp;Worked at **[Noor Infotech](https://noorinfotech.co.in/)**, Malegaon — custom software, websites, mobile apps, e-commerce & SEO. Also worked on **Wigital Campus**, a school/college ERP.
-- 💼 &nbsp;Also working at **Bloom Agency** — page design, content writing & on-page SEO.
 - 🌱 &nbsp;Currently learning **Python** and building with AI / Claude skills.
 - 👯 &nbsp;Looking to collaborate on **bug hunting & open source**.
 - 📫 &nbsp;Reach me: [X / Twitter](https://twitter.com/faizee_asad) · [LinkedIn](https://in.linkedin.com/in/faizee-asad-566341200)
