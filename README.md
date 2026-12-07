@@ -18,7 +18,7 @@
 
 ## 👁️‍🗨️ About me
 
-- 🔭 &nbsp;Founder at **[Noor Infotech](https://noorinfotech.co.in/)**, Malegaon — custom software, websites, mobile apps, e-commerce & SEO since 2010. Also built **Wigital Campus**, a school/college ERP.
+- 🔭 &nbsp;Worked at **[Noor Infotech](https://noorinfotech.co.in/)**, Malegaon — custom software, websites, mobile apps, e-commerce & SEO. Also worked on **Wigital Campus**, a school/college ERP.
 - 💼 &nbsp;Also working at **Bloom Agency** — page design, content writing & on-page SEO.
 - 🌱 &nbsp;Currently learning **Python** and building with AI / Claude skills.
 - 👯 &nbsp;Looking to collaborate on **bug hunting & open source**.
@@ -54,7 +54,6 @@
 
 - 🌐 Portfolio: **[asadfaizee.is-a.dev](https://asadfaizee.is-a.dev/)** — Projects · Open Source Contributions · Research, all in separate sections
 - ✍️ Blog: **[blog.asadfaizee.is-a.dev](https://blog.asadfaizee.is-a.dev/)** — 39 posts, including the weekly *Open Source & AI Radar* series
-- 🏢 Company: **[noorinfotech.co.in](https://noorinfotech.co.in/)**
 - 🛠️ Tools: **[utilzyhub.com](https://utilzyhub.com/)**
 
 ## 🔗 Connect with me
