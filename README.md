@@ -4,7 +4,7 @@
 </h3>
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Builder+%26+Open+Source+Contributor;Web+Developer+%26+SEO;Building+UtilzyHub+%26+BharatSkills&font=Fira+Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&size=22"></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Bug+Bounty+Hunter+%26+Security+Researcher;Web+Developer+%26+SEO;Building+UtilzyHub+%26+BharatSkills&font=Fira+Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&size=22"></a>
 </p>
 
 <p align="center">
@@ -30,21 +30,18 @@
 | Project | What it is |
 |---|---|
 | **[UtilzyHub](https://utilzyhub.com/)** | 104+ free online tools for a global audience — finance, SEO, developer, image & India-focused tools (GST, Kruti Dev, GATE). Growing towards 1000+ tools. |
+| **[Awesome Online Tools](https://github.com/utilzyhubtools/awesome-online-tools)** | Curated directory of 150 free online tools — [browse the directory](https://utilzyhubtools.github.io/awesome-online-tools/), UtilzyHub's tools are listed & featured there. Submit your tool free. |
 | **[BharatSkills](https://github.com/Faizee-Asad/BharatSkills)** | India-first AI agent skills bundle — 35 live skills for GST, UPI, WhatsApp Business, school fees, Hindi typing, Indian exams, PF/ESI & more. First outside contribution merged Dec 2026. |
 | **[Hinglish Bharat Assistant](https://github.com/Faizee-Asad/hinglish-bharat-assistant)** | Fine-tuning Qwen2.5-3B-Instruct (QLoRA) on Hinglish Indian tasks — GST, UPI, school, dukaan, exams. |
 | **[InstaRecon](https://github.com/Faizee-Asad/InstaRecon)** ⭐ 27 | Professional Instagram OSINT tool in Python for authorized security research & penetration testing. |
 
-## 🤝 Open Source Contributions
+## 🐛 Bug Bounty & Security Research
 
-**Shipped / Merged (with credit):**
-- **elementalsouls/Claude-BugHunter** — §4.5 PCAP/PCAPNG sanitization (PR #177, shipped via #245) & §4.6 Burp Suite sanitization (PR #246)
-- **alesha-pro/llm.asm** — PRs #21, #44 & #72 merged
-
-**Open, awaiting review:**
-- **elementalsouls/Claude-OSINT** — [PR #35](https://github.com/elementalsouls/Claude-OSINT/pull/35) SASE / zero-trust vendor fingerprints
-- **KathanP19/HowToHunt** — [PR #264](https://github.com/KathanP19/HowToHunt/pull/264) Web Cache Poisoning & Deception guide
-- **google-gemini/gemini-cli** — [PR #30539](https://github.com/google-gemini/gemini-cli/pull/30539) HookDecision docs (ask, approve) · Google CLA signed ✅
-- **sorrycc/product-words** — [PR #1](https://github.com/sorrycc/product-words/pull/1) "Touch target size" — the repo's first PR
+- 🎯 &nbsp;**Bugcrowd — Freelance Security Researcher (Feb 2020 – Present)** — accessing & securing web applications through bug bounty programs.
+- 🔍 &nbsp;Vulnerability assessment with **Nmap, Burp Suite, Metasploit & sqlmap** — SQLi, XSS, CSRF, Broken Authentication, Broken Access Control, SSTI, command injection & privilege escalation.
+- 🏆 &nbsp;**Hall of Fame / Responsible Disclosure:** Wageningen University & Research, OpenMage & Mount Sinai Health (HackerOne), US Bureau of Reclamation, US Agency for Global Media, RMIT University, Roobet, USPTO, Geotab, Dick's Sporting Goods, Just Eat Takeaway, OYO Rooms & Takealot — full list on my [portfolio Wall of Fame](https://asadfaizee.is-a.dev/).
+- 📚 &nbsp;**[Bug-Bounty](https://github.com/Faizee-Asad/Bug-Bounty)** ⭐ 7 — my bug bounty hunting notes, checklists & resources.
+- 🛡️ &nbsp;**[JIRA-Vulnerabilities](https://github.com/Faizee-Asad/JIRA-Vulnerabilities)** ⭐ 12 — Jira vulnerability research collection, notes & references.
 
 ## 🔬 Research & Publications
 
