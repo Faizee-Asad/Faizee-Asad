@@ -29,8 +29,9 @@
 | Project | What it is |
 |---|---|
 | **[UtilzyHub](https://utilzyhub.com/)** | Nearly 300 free online tools for a global audience — finance, SEO, developer, image & India-focused tools (GST, Kruti Dev, GATE). Growing towards 1000+ tools. |
-| **[Awesome Online Tools](https://github.com/utilzyhubtools/awesome-online-tools)** | Curated directory of 332 free online tools — [browse the directory](https://utilzyhubtools.github.io/awesome-online-tools/), UtilzyHub's tools are listed & featured there. Submit your tool free. |
+| **[Awesome Online Tools](https://github.com/utilzyhubtools/awesome-online-tools)** | Curated directory of 410 free online tools — [browse the directory](https://utilzyhubtools.github.io/awesome-online-tools/), UtilzyHub's tools are listed & featured there. Submit your tool free. |
 | **[Restaurant QR Menu SaaS](https://github.com/Faizee-Asad/qr-menu-saas)** | Multi-tenant QR menu platform for restaurants & cafés — digital menus, table QR codes, WhatsApp ordering, scan analytics & Razorpay subscriptions (₹299/mo Starter). Plain PHP 8.1+ & MySQL, no framework, runs on shared hosting. |
+| **[CampusPrint](https://github.com/Faizee-Asad/campusprint)** | Hostel & campus print-on-demand platform — students upload documents, pay by UPI and collect prints at the hostel gate with OTP-verified handover. Shop queue, pricing engine, 48h file auto-delete. Plain PHP 8.1+ & MySQL, no framework. |
 | **[BharatSkills](https://github.com/Faizee-Asad/BharatSkills)** | India-first AI agent skills bundle — 35 live skills for GST, UPI, WhatsApp Business, school fees, Hindi typing, Indian exams, PF/ESI & more. First outside contribution merged Dec 2026. |
 | **[Hinglish Bharat Assistant](https://github.com/Faizee-Asad/hinglish-bharat-assistant)** | Fine-tuning Qwen2.5-3B-Instruct (QLoRA) on Hinglish Indian tasks — GST, UPI, school, dukaan, exams. |
 | **[InstaRecon](https://github.com/Faizee-Asad/InstaRecon)** ⭐ 27 | Professional Instagram OSINT tool in Python for authorized security research & penetration testing. |
